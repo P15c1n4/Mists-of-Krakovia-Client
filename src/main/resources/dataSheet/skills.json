@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "skill": [
+    {
+      "name": "Fireball I",
+      "id": 7,
+      "skill_type": "NORMAL",
+      "speed": 0,
+      "cooldown": 5000
+    },
+    {
+      "name": "Fireball II",
+      "id": 8,
+      "skill_type": "NORMAL",
+      "speed": 0,
+      "cooldown": 5000
+    },
+    {
+      "name": "Fireball III",
+      "id": 9,
+      "skill_type": "NORMAL",
+      "speed": 0,
+      "cooldown": 5000
+    },
+    {
+      "name": "Slime Shot I",
+      "id": 10,
+      "skill_type": "PROJECTILE",
+      "speed": 200,
+      "cooldown": 0
+    },
+    {
+      "name": "Electric Orb I",
+      "id": 14,
+      "skill_type": "NORMAL",
+      "speed": 0,
+      "cooldown": 7000
+    },
+    {
+      "name": "Electric Orb II",
+      "id": 15,
+      "skill_type": "PROJECTILE",
+      "speed": 200,
+      "cooldown": 3000
+    },
+    {
+      "name": "Alien Cage",
+      "id": 16,
+      "skill_type": "NORMAL",
+      "speed": 0,
+      "cooldown": 0
+    }
+  ]
+
+}

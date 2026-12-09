@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "drops_packs": [
+    {
+      "id": 1,
+      "packs": [
+        {
+          "id": 1,
+          "rate": 0.9,
+          "drop": [11]
+        }
+      ]
+    }
+  ]
+}

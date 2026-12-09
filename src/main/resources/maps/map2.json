@@ -1,0 +1,27 @@
+{
+  "id": 2,
+  "teleport_data": [
+        {"x": 0, "y": 8, "dest_map": 1, "dest_x":  23, "dest_y":  7},
+        {"x": 0, "y": 7, "dest_map": 1, "dest_x":  23, "dest_y":  6}
+  ],
+  "enemy_list": [
+    {
+      "drop_peck": 1,
+      "texture":  "assets/boss1_32_.png",
+      "direction_spawn": 0,
+      "speed": 20,
+      "x" : 19,
+      "y": 7,
+      "box_left_x": 0,
+      "box_right_x": 32,
+      "up_box_y": 32,
+      "down_box_y": -64,
+      "hp": 1000,
+      "max_hp": 1000,
+      "mp": 0,
+      "max_mp": 0,
+      "visible": true,
+      "type": "ENEMY_BOSS"
+    }
+  ]
+}
